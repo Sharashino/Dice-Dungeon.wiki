@@ -2,13 +2,25 @@ Welcome to the Dice-Dungeon wiki!
 
 
 Blocks
-- Sand
 - Grass
-- Rock
+- Dirt
 - Snow
+
+Resources
+- Rock
+- Wood
+- Sand
 
 Ores
 - Coal
 - Iron
 - Gold
+
+Locations
+- Mine
+- Cave
+- Merchant
+
+  
+
 
